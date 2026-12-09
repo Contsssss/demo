@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fattoriale/fattoriale.vcxproj" Id="41480391-9c21-4ce6-9b53-ccdec1b4aa98" />
+</Solution>
